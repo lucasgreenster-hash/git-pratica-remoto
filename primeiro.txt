@@ -1,1 +1,2 @@
 Meu primeiro arquivo no repositório Git
+Esta linha foi adicionada pelo "colega" no GitHub
